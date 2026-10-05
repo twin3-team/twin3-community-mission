@@ -1,0 +1,17 @@
+{
+  "order": "cis2042/adminhub#1 RR-AGE-CLEANUP-20261004@V1",
+  "order_commit": "4d7c0572aaf0004f805a7984932dffba9390f1a7",
+  "cutoff": "2026-08-04T15:20:57Z",
+  "date_basis": "tip committer date; not branch creation/push time",
+  "purpose": "Recovery only. DO NOT MERGE or delete this archive ref.",
+  "default_branch": "main",
+  "source_main": "f22d7c4303b304152aa575a9473428f5ce5e4d32",
+  "refs": [
+    {
+      "name": "docs/poc-soulbound-token-v1",
+      "sha": "9684babcaa315018273cefc10e95cdcf956de119",
+      "last_commit": "2026-07-28T05:08:59Z"
+    }
+  ],
+  "recovery": "Recreate the original branch at the exact SHA after checking no current branch exists. All original tips are direct parents of this archive commit."
+}
